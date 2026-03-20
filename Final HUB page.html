@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<!-- saved from url=(0071)file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leading Edge Info Solutions – #1 AI Marketing Agency</title>
+<link href="./Final HUB page_files/css2" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --navy:#0d1b4b;
+  --navy2:#1a2d6e;
+  --teal:#00b4a6;
+  --teal-light:#00cfc0;
+  --teal-bg:#e6faf9;
+  --orange:#f5a623;
+  --orange-dk:#e09210;
+  --white:#ffffff;
+  --off:#f5f6fa;
+  --light:#eef0f6;
+  --border:#dde2ef;
+  --text:#0d1b4b;
+  --mid:#4a5a7e;
+  --muted:#8a9bb8;
+  --sh-sm:0 2px 14px rgba(13,27,75,.07);
+  --sh-md:0 6px 30px rgba(13,27,75,.11);
+  --sh-lg:0 16px 52px rgba(13,27,75,.14);
+  --fh:'Nunito',sans-serif;
+  --fb:'Nunito Sans',sans-serif;
+}
+body{font-family:var(--fb);background:var(--white);color:var(--text);overflow-x:hidden;line-height:1.65}
+a{text-decoration:none}
+img{max-width:100%;display:block}
+
+/* ── TOPBAR ── */
+.topbar{background:var(--navy);padding:9px 5%;text-align:center;font-size:13px;font-weight:600;color:#fff}
+.topbar a{color:var(--orange)}
+
+/* ── NAV ── */
+nav{position:sticky;top:0;z-index:300;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);box-shadow:var(--sh-sm)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px;padding:0 5%}
+.nav-logo img{height:46px;width:auto;object-fit:contain}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{font-size:13.5px;font-weight:600;color:var(--mid);transition:color .2s}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{background:var(--orange);color:#fff;border:none;padding:.6rem 1.6rem;font-size:13.5px;font-weight:700;border-radius:30px;cursor:pointer;font-family:var(--fh);transition:all .2s}
+.nav-cta:hover{background:var(--orange-dk);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+
+/* ── PARTNER STRIP ── */
+.partner-strip{background:var(--off);border-bottom:1px solid var(--border);padding:11px 5%;display:flex;align-items:center;gap:2rem;overflow:hidden}
+.ps-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.ps-logos{display:flex;align-items:center;gap:2.5rem;flex-wrap:wrap}
+.ps-logos img{height:24px;width:auto;opacity:.45;filter:grayscale(1);transition:all .2s;object-fit:contain}
+.ps-logos img:hover{opacity:.85;filter:grayscale(0)}
+
+/* ── HERO ── */
+.hero{padding:80px 5% 70px;background:var(--white);position:relative;overflow:hidden}
+.hero-glow1{position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(0,180,166,.08) 0%,transparent 65%);pointer-events:none}
+.hero-glow2{position:absolute;bottom:-80px;left:-80px;width:450px;height:450px;background:radial-gradient(circle,rgba(13,27,75,.04) 0%,transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr 400px;gap:4rem;align-items:start;position:relative;z-index:1}
+
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--teal-bg);border:1px solid rgba(0,180,166,.3);border-radius:30px;padding:7px 18px;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--teal);margin-bottom:1.5rem}
+.bdot{width:7px;height:7px;background:var(--teal);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+
+.hero h1{font-family:var(--fh);font-size:clamp(2.5rem,4.2vw,3.8rem);font-weight:900;line-height:1.1;letter-spacing:-.02em;color:var(--navy);margin-bottom:1.2rem}
+.hero h1 .tc{color:var(--teal)}
+.hero h1 .oc{color:var(--orange)}
+.hero-desc{font-size:1.05rem;color:var(--mid);line-height:1.75;max-width:520px;margin-bottom:2rem}
+.hero-desc strong{color:var(--navy);font-weight:700}
+
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.btn-p{background:var(--orange);color:#fff;border:none;padding:.85rem 2.2rem;font-size:15px;font-weight:700;border-radius:30px;cursor:pointer;font-family:var(--fh);transition:all .2s;display:inline-block;box-shadow:0 4px 18px rgba(245,166,35,.3)}
+.btn-p:hover{background:var(--orange-dk);transform:translateY(-2px);box-shadow:0 8px 26px rgba(245,166,35,.38)}
+.btn-o{background:transparent;color:var(--navy);border:2px solid var(--navy);padding:.85rem 2.2rem;font-size:15px;font-weight:700;border-radius:30px;cursor:pointer;font-family:var(--fh);transition:all .2s;display:inline-block}
+.btn-o:hover{background:var(--navy);color:#fff}
+
+/* screens image */
+.hero-screen-img{width:100%;border-radius:14px;box-shadow:var(--sh-lg);margin-top:1.5rem;border:1px solid var(--border)}
+
+.hero-proof{display:flex;gap:2rem;padding-top:1.75rem;border-top:1px solid var(--border);flex-wrap:wrap}
+.pi .n{font-family:var(--fh);font-size:1.9rem;font-weight:900;color:var(--navy);line-height:1}
+.pi .n span{color:var(--teal)}
+.pi .l{font-size:11.5px;color:var(--muted);margin-top:3px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+
+/* FORM */
+.form-card{background:#fff;border-radius:16px;box-shadow:var(--sh-lg);border:1px solid var(--border);overflow:hidden}
+.fc-head{background:var(--navy);padding:1.5rem 1.75rem;text-align:center}
+.fc-head .fc-tag{display:inline-block;background:var(--orange);color:#fff;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:.7rem}
+.fc-head h3{font-family:var(--fh);font-size:1.25rem;font-weight:800;color:#fff}
+.fc-head p{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:4px}
+/* partner logos inside form head */
+.fc-partner-logos{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:1rem}
+.fc-partner-logos img{height:20px;width:auto;opacity:.6;filter:brightness(10);object-fit:contain}
+.fc-body{padding:1.5rem 1.75rem}
+.fg{margin-bottom:.85rem}
+.fg input,.fg select{width:100%;background:var(--off);border:1.5px solid var(--border);border-radius:8px;padding:.7rem 1rem;font-size:13.5px;color:var(--text);font-family:var(--fb);outline:none;transition:border .2s}
+.fg input::placeholder{color:var(--muted)}
+.fg input:focus,.fg select:focus{border-color:var(--teal);background:#fff}
+.fg select{color:var(--muted)}
+.fg select option{color:var(--text)}
+.btn-form{width:100%;background:var(--orange);color:#fff;border:none;padding:.9rem;font-size:15px;font-weight:800;border-radius:30px;cursor:pointer;font-family:var(--fh);letter-spacing:.03em;transition:all .2s;margin-top:.3rem;box-shadow:0 4px 16px rgba(245,166,35,.3)}
+.btn-form:hover{background:var(--orange-dk);transform:translateY(-1px)}
+.form-note{font-size:11.5px;color:var(--muted);text-align:center;margin-top:.7rem}
+.form-trust{display:flex;justify-content:center;gap:1.2rem;margin-top:.8rem;flex-wrap:wrap}
+.ft-item{font-size:11px;font-weight:700;color:var(--teal);display:flex;align-items:center;gap:4px}
+.ft-item::before{content:'✓';font-weight:900}
+
+/* ── STATS STRIP ── */
+.stats-strip{background:var(--navy);padding:2.8rem 5%}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1)}
+.sb{background:var(--navy);padding:1.8rem 2rem;text-align:center}
+.sb .sn{font-family:var(--fh);font-size:2.6rem;font-weight:900;color:#fff;line-height:1}
+.sb .sn span{color:var(--teal)}
+.sb .sl{font-size:12.5px;color:rgba(255,255,255,.5);margin-top:6px;font-weight:600;letter-spacing:.03em}
+
+/* ── SECTION ── */
+.sec{padding:90px 5%}
+.sec.bg-off{background:var(--off)}
+.sec-tag{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:.9rem}
+.sec-tag::before{content:'';width:20px;height:2.5px;background:var(--teal);border-radius:2px;flex-shrink:0}
+.sec-title{font-family:var(--fh);font-size:clamp(1.85rem,3vw,2.65rem);font-weight:900;color:var(--navy);line-height:1.12;margin-bottom:.85rem;letter-spacing:-.02em}
+.sec-title .tc{color:var(--teal)}
+.sec-title .oc{color:var(--orange)}
+.sec-sub{font-size:1rem;color:var(--mid);max-width:540px;line-height:1.7}
+
+/* ── SERVICES ── */
+.svc-hdr{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;flex-wrap:wrap;gap:1rem}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.svc-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:2rem 2.2rem;transition:all .25s;box-shadow:var(--sh-sm);position:relative;overflow:hidden}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--teal),var(--teal-light));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.svc-card:hover{border-color:rgba(0,180,166,.4);transform:translateY(-4px);box-shadow:var(--sh-lg)}
+.svc-card:hover::after{transform:scaleX(1)}
+/* service icon image */
+.svc-icon-img{width:56px;height:56px;object-fit:contain;margin-bottom:1.1rem}
+.svc-card h3{font-family:var(--fh);font-size:1.2rem;font-weight:800;color:var(--navy);margin-bottom:.55rem}
+.svc-card p{font-size:13.5px;color:var(--mid);line-height:1.65;margin-bottom:1.1rem}
+.svc-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.stag{font-size:11px;font-weight:700;color:var(--teal);background:var(--teal-bg);border-radius:4px;padding:3px 10px}
+.svc-link{font-size:13.5px;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:5px;border-bottom:2px solid var(--teal);padding-bottom:2px;transition:color .2s}
+.svc-link:hover{color:var(--teal)}
+
+/* WHY US ICONS */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.why-pts{display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem}
+.wp{display:flex;gap:1.1rem;align-items:flex-start}
+.wp-img{width:48px;height:48px;object-fit:contain;flex-shrink:0}
+.wp-body h4{font-size:14.5px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.wp-body p{font-size:13.5px;color:var(--mid);line-height:1.6}
+/* results panel */
+.rp{background:#fff;border-radius:16px;box-shadow:var(--sh-lg);border:1.5px solid var(--border);overflow:hidden}
+.rp-head{background:var(--navy);padding:1.4rem 1.75rem}
+.rp-head h3{font-family:var(--fh);font-size:1.1rem;font-weight:800;color:#fff}
+.rp-head p{font-size:12px;color:rgba(255,255,255,.5);margin-top:3px}
+.rr{display:flex;justify-content:space-between;align-items:center;padding:.9rem 1.75rem;border-bottom:1px solid var(--border)}
+.rr:last-of-type{border-bottom:none}
+.rr-lbl{font-size:13.5px;color:var(--mid)}
+.rr-right{display:flex;align-items:center;gap:10px}
+.rr-val{font-family:var(--fh);font-size:1.4rem;font-weight:900;color:var(--navy)}
+.rr-tag{font-size:10.5px;font-weight:700;color:#0a6640;background:#e6f7ef;border:1px solid #b3e6cc;padding:3px 9px;border-radius:20px}
+.rp-cta{padding:1.2rem 1.75rem;background:var(--off);text-align:center}
+
+/* ── CASE STUDIES ── */
+.cases-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3rem}
+.case-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--sh-sm);transition:all .25s;display:grid;grid-template-columns:200px 1fr}
+.case-card:hover{transform:translateY(-3px);box-shadow:var(--sh-lg);border-color:rgba(0,180,166,.4)}
+.case-img{width:200px;height:100%;object-fit:cover;display:block}
+.case-body{padding:1.5rem}
+.case-ind{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:.35rem}
+.case-body h4{font-family:var(--fh);font-size:1.1rem;font-weight:800;color:var(--navy);margin-bottom:.4rem}
+.case-body p{font-size:13px;color:var(--mid);line-height:1.6;margin-bottom:.9rem}
+.case-result-big{font-family:var(--fh);font-size:2rem;font-weight:900;color:var(--teal);margin-bottom:.3rem;line-height:1}
+.case-result-lbl{font-size:11.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.8rem}
+.kpis{display:flex;gap:.5rem;flex-wrap:wrap}
+.kpi{font-size:11px;font-weight:700;color:var(--teal);background:var(--teal-bg);border-radius:4px;padding:3px 9px}
+
+/* ── PROCESS with images ── */
+.proc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;margin-top:3rem}
+.proc-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--sh-sm);display:flex;align-items:center;gap:0;transition:all .25s}
+.proc-card:hover{box-shadow:var(--sh-md);border-color:rgba(0,180,166,.35)}
+.proc-img{width:130px;height:130px;object-fit:contain;padding:1.2rem;flex-shrink:0;background:var(--teal-bg)}
+.proc-body{padding:1.2rem 1.4rem}
+.proc-num{font-family:var(--fh);font-size:.85rem;font-weight:800;color:var(--teal);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.3rem}
+.proc-body h4{font-family:var(--fh);font-size:1.05rem;font-weight:800;color:var(--navy);margin-bottom:.4rem}
+.proc-body p{font-size:13px;color:var(--mid);line-height:1.6}
+
+/* ── TESTIMONIALS with real avatars ── */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.testi-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.75rem;box-shadow:var(--sh-sm);position:relative}
+.testi-card::before{content:'\201C';font-family:Georgia,serif;font-size:4rem;color:var(--teal-bg);position:absolute;top:12px;right:18px;line-height:1}
+.testi-stars img{height:20px;width:auto;margin-bottom:.9rem}
+.testi-text{font-size:13.5px;color:var(--mid);line-height:1.7;font-style:italic;margin-bottom:1.25rem}
+.testi-author{display:flex;align-items:center;gap:.85rem}
+.t-avatar img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--teal-bg)}
+.t-name{font-size:13.5px;font-weight:700;color:var(--navy)}
+.t-role{font-size:12px;color:var(--muted)}
+
+/* ── CLIENT LOGOS GRID ── */
+.client-logos-grid{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.5rem;justify-content:center;align-items:center}
+.cl-box{background:#fff;border:1.5px solid var(--border);border-radius:10px;padding:.7rem 1.2rem;display:flex;align-items:center;justify-content:center;min-width:120px;height:58px;transition:all .2s;box-shadow:var(--sh-sm)}
+.cl-box:hover{border-color:var(--teal);box-shadow:var(--sh-md)}
+.cl-box img{max-height:34px;max-width:110px;width:auto;object-fit:contain;filter:grayscale(1) opacity(.6);transition:filter .2s}
+.cl-box:hover img{filter:grayscale(0) opacity(1)}
+
+/* ── SCREENS SECTION ── */
+.screens-sec{background:var(--navy);padding:80px 5%;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.screens-copy h2{font-family:var(--fh);font-size:clamp(1.8rem,3vw,2.5rem);font-weight:900;color:#fff;line-height:1.15;margin-bottom:1rem;letter-spacing:-.02em}
+.screens-copy h2 span{color:var(--teal)}
+.screens-copy p{font-size:1rem;color:rgba(255,255,255,.65);line-height:1.7;margin-bottom:2rem}
+.screens-img{width:100%;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+
+/* ── FINAL CTA ── */
+.final-cta{background:var(--navy);padding:90px 5%;text-align:center;position:relative;overflow:hidden}
+.final-cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(0,180,166,.12) 0%,transparent 60%);pointer-events:none}
+.final-cta h2{font-family:var(--fh);font-size:clamp(2rem,4vw,3.2rem);font-weight:900;color:#fff;line-height:1.12;margin-bottom:.9rem;position:relative;letter-spacing:-.02em}
+.final-cta h2 span{color:var(--teal)}
+.final-cta>p{font-size:1rem;color:rgba(255,255,255,.6);max-width:520px;margin:0 auto 2.5rem;position:relative}
+.final-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative}
+.btn-w{background:#fff;color:var(--navy);border:none;padding:1rem 2.5rem;font-size:15px;font-weight:800;border-radius:30px;cursor:pointer;font-family:var(--fh);transition:all .2s;display:inline-block;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.btn-w:hover{background:var(--off);transform:translateY(-2px)}
+.btn-org{background:var(--orange);color:#fff;border:none;padding:1rem 2.5rem;font-size:15px;font-weight:800;border-radius:30px;cursor:pointer;font-family:var(--fh);transition:all .2s;display:inline-block;box-shadow:0 4px 18px rgba(245,166,35,.35)}
+.btn-org:hover{background:var(--orange-dk);transform:translateY(-2px)}
+.cta-sub{font-size:12.5px;color:rgba(255,255,255,.4);margin-top:1.5rem;position:relative}
+.cta-sub a{color:var(--teal);font-weight:700}
+
+/* ── OFFICES ── */
+.offices{background:var(--off);padding:60px 5%}
+.offices-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:2.5rem}
+.office-card{background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;box-shadow:var(--sh-sm)}
+.office-card img{height:36px;width:auto;object-fit:contain;margin:0 auto 1rem}
+.office-card h4{font-family:var(--fh);font-size:1rem;font-weight:800;color:var(--navy);margin-bottom:.4rem}
+.office-card p{font-size:12.5px;color:var(--muted);line-height:1.55}
+
+/* ── FOOTER ── */
+footer{background:var(--white);border-top:1px solid var(--border);padding:1.75rem 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+footer p{font-size:12.5px;color:var(--muted);font-weight:600}
+.footer-links{display:flex;gap:1.75rem}
+.footer-links a{font-size:12.5px;color:var(--muted);font-weight:600;transition:color .2s}
+.footer-links a:hover{color:var(--teal)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .form-card{max-width:480px}
+  .sg{grid-template-columns:repeat(2,1fr)}
+  .svc-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr;gap:3rem}
+  .cases-grid{grid-template-columns:1fr}
+  .case-card{grid-template-columns:1fr}
+  .case-img{width:100%;height:200px}
+  .proc-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr 1fr}
+  .screens-sec{grid-template-columns:1fr;gap:3rem}
+  .offices-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-hdr{flex-direction:column;align-items:flex-start}
+  nav .nav-links{display:none}
+}
+@media(max-width:640px){
+  .sec{padding:60px 5%}
+  .testi-grid{grid-template-columns:1fr}
+  .offices-grid{grid-template-columns:1fr 1fr}
+  .hero-proof{flex-wrap:wrap;gap:1.5rem}
+  footer{flex-direction:column;text-align:center}
+  .final-btns{flex-direction:column;align-items:center}
+  .hero{padding:55px 5% 45px}
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.hero-badge{animation:fadeUp .5s ease both}
+.hero h1{animation:fadeUp .5s .1s ease both}
+.hero-desc{animation:fadeUp .5s .2s ease both}
+.hero-actions{animation:fadeUp .5s .3s ease both}
+.hero-proof{animation:fadeUp .5s .4s ease both}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  🎯 <strong>Limited Offer:</strong> FREE AI-Powered SEO Audit — Worth $500.
+  <a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#lead-form"> Claim It Now →</a>
+  &nbsp;|&nbsp;
+  Call: <a href="tel:+18574918519"><strong>+1 857 491 8519</strong></a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <a href="https://leadingedgeinfosolutions.com/">
+        <img src="./Final HUB page_files/lesi-logo-mainwebsite1-1-1.png" alt="Leading Edge Info Solutions">
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#services">Services</a></li>
+      <li><a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#results">Results</a></li>
+      <li><a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#process">How We Work</a></li>
+      <li><a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#reviews">Reviews</a></li>
+    </ul>
+    <a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#lead-form" class="nav-cta">Get Free Audit</a>
+  </div>
+</nav>
+
+<!-- PARTNER STRIP -->
+<div class="partner-strip">
+  <span class="ps-label">Official Partners:</span>
+  <div class="ps-logos">
+    <img src="./Final HUB page_files/google-partners.png" alt="Google Partner">
+    <img src="./Final HUB page_files/Meta.png" alt="Meta">
+    <img src="./Final HUB page_files/Adobe-logo.png" alt="Adobe">
+    <img src="./Final HUB page_files/hubspot-new.png" alt="HubSpot">
+    <img src="./Final HUB page_files/shopyfy-new.png" alt="Shopify">
+    <img src="./Final HUB page_files/Bing-ads.png" alt="Bing Ads">
+    <img src="./Final HUB page_files/google-analitcs.png" alt="Google Analytics">
+    <img src="./Final HUB page_files/godaddy.png" alt="GoDaddy">
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="lead-form">
+  <div class="hero-glow1"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-grid">
+
+    <!-- LEFT -->
+    <div>
+      <div class="hero-badge"><span class="bdot"></span>#1 AI-Powered Digital Marketing Agency — USA</div>
+      <h1>Grow Smarter. <span class="tc">Market with</span><br><span class="oc">Precision.</span></h1>
+      <p class="hero-desc">We've generated <strong>$2.4M+ in client revenue</strong>, ranked <strong>5M+ organic keywords</strong>, and delivered <strong>95,000+ qualified leads</strong> for US businesses. Build on Relationships, Results, and Reach — that's the LEIS promise.</p>
+      <div class="hero-actions">
+        <a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#lead-form" class="btn-p">Let's Grow With Us →</a>
+        <a href="https://calendly.com/leis1/30min" target="_blank" class="btn-o">Book a Strategy Call</a>
+      </div>
+      <div class="hero-proof">
+        <div class="pi"><div class="n">5M<span>+</span></div><div class="l">Keywords Ranked</div></div>
+        <div class="pi"><div class="n">95K<span>+</span></div><div class="l">Leads Generated</div></div>
+        <div class="pi"><div class="n">12<span>+</span></div><div class="l">Years Experience</div></div>
+        <div class="pi"><div class="n">25K<span>+</span></div><div class="l">Projects Done</div></div>
+      </div>
+
+    </div>
+
+    <!-- FORM -->
+    <div class="form-card" id="lead-form-card">
+      <div class="fc-head">
+        <div class="fc-tag">Free — Worth $500</div>
+        <h3>Get Your AI SEO Audit</h3>
+        <p>Discover what's holding your business back</p>
+        <div class="fc-partner-logos">
+          <img src="./Final HUB page_files/google-partner.png" alt="Google Partner">
+          <img src="./Final HUB page_files/facebook-partner.png" alt="Meta Partner">
+        </div>
+      </div>
+      <div class="fc-body">
+        <div class="fg"><input type="text" placeholder="Your Full Name *" required=""></div>
+        <div class="fg"><input type="email" placeholder="Business Email *" required=""></div>
+        <div class="fg"><input type="text" placeholder="Website URL *"></div>
+        <div class="fg"><input type="tel" placeholder="Phone Number (US)"></div>
+        <div class="fg">
+          <select>
+            <option value="" disabled="" selected="">I Need Help With...</option>
+            <option>SEO &amp; Organic Growth</option>
+            <option>Google / PPC Ads</option>
+            <option>Social Media Marketing</option>
+            <option>Web Design &amp; Development</option>
+            <option>Full Digital Marketing Strategy</option>
+          </select>
+        </div>
+        <button class="btn-form">Claim My Free Audit Now →</button>
+        <p class="form-note">No credit card. No contracts. No spam.</p>
+        <div class="form-trust">
+          <span class="ft-item">Google Partner</span>
+          <span class="ft-item">Meta Certified</span>
+          <span class="ft-item">12+ Yrs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="sg">
+    <div class="sb"><div class="sn">$2.4<span>M+</span></div><div class="sl">Revenue Generated</div></div>
+    <div class="sb"><div class="sn">95<span>K+</span></div><div class="sl">Leads Delivered</div></div>
+    <div class="sb"><div class="sn">1,200<span>+</span></div><div class="sl">Websites Built</div></div>
+    <div class="sb"><div class="sn">5<span>M+</span></div><div class="sl">Keywords Ranked</div></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="svc-hdr">
+    <div>
+      <span class="sec-tag">What We Do</span>
+      <h2 class="sec-title">Full-Service <span class="tc">Growth Marketing</span>,<br>Done Right</h2>
+    </div>
+    <a href="https://leadingedgeinfosolutions.com/get-a-quote/" class="btn-p" style="font-size:13.5px;padding:.7rem 1.7rem">See All Services →</a>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card">
+      <img class="svc-icon-img" src="./Final HUB page_files/Rank-1-Stay-There.png" alt="SEO">
+      <h3>SEO &amp; Organic Growth</h3>
+      <p>We've ranked over 5 million keywords. Our AI-assisted SEO strategy combines technical audits, content authority, and aggressive link building to put your business on page 1 — and keep it there permanently.</p>
+      <div class="svc-tags"><span class="stag">Local SEO</span><span class="stag">eCommerce SEO</span><span class="stag">Link Building</span><span class="stag">Technical SEO</span></div>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="svc-link">Explore SEO Services →</a>
+    </div>
+    <div class="svc-card">
+      <img class="svc-icon-img" src="./Final HUB page_files/Boost-20x-ROI.png" alt="PPC">
+      <h3>PPC &amp; Paid Advertising</h3>
+      <p>Every dollar you spend on ads should multiply. Our PPC specialists build ROI-driven campaigns on Google, Meta, LinkedIn, and YouTube — delivering consistent leads with lower CPAs and higher ROAS.</p>
+      <div class="svc-tags"><span class="stag">Google Ads</span><span class="stag">Facebook Ads</span><span class="stag">LinkedIn Ads</span><span class="stag">YouTube Ads</span></div>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="svc-link">Explore PPC Services →</a>
+    </div>
+    <div class="svc-card">
+      <img class="svc-icon-img" src="./Final HUB page_files/Transparent-Reporting.png" alt="Social Media">
+      <h3>Social Media Marketing</h3>
+      <p>Social media isn't just about posting — it's about connecting and converting. We manage your entire social presence with data-driven content, community management, and campaigns that build real engagement.</p>
+      <div class="svc-tags"><span class="stag">Instagram</span><span class="stag">Facebook</span><span class="stag">LinkedIn</span><span class="stag">YouTube</span></div>
+      <a href="https://leadingedgeinfosolutions.com/social-media-marketing-services/" class="svc-link">Explore Social Services →</a>
+    </div>
+    <div class="svc-card">
+      <img class="svc-icon-img" src="./Final HUB page_files/Proven-Expertise.png" alt="Web Design">
+      <h3>Web Design &amp; Development</h3>
+      <p>1,200+ websites built. We design fast, conversion-optimized websites that generate leads around the clock. WordPress, Shopify, or custom development — we build digital experiences that perform.</p>
+      <div class="svc-tags"><span class="stag">WordPress</span><span class="stag">Shopify</span><span class="stag">UI/UX Design</span><span class="stag">Speed Optimization</span></div>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="svc-link">Explore Web Services →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY LEIS -->
+<section class="sec bg-off" id="results">
+  <div class="why-grid">
+    <div>
+      <span class="sec-tag">Why Choose LEIS</span>
+      <h2 class="sec-title">We Don't Just <span class="oc">Promise</span> —<br>We <span class="tc">Prove It.</span></h2>
+      <p class="sec-sub">Unlike agencies that hide behind vanity metrics, we show you exactly what's working and what your ROI looks like — every single month, in plain English.</p>
+      <div class="why-pts">
+        <div class="wp">
+          <img class="wp-img" src="./Final HUB page_files/Boost-20x-ROI.png" alt="ROI">
+          <div class="wp-body">
+            <h4>Boost 20x ROI</h4>
+            <p>We're not just about promises — we deliver 20%+ ROAS, ensuring every marketing dollar counts and multiplies.</p>
+          </div>
+        </div>
+        <div class="wp">
+          <img class="wp-img" src="./Final HUB page_files/Rank-1-Stay-There.png" alt="Rank #1">
+          <div class="wp-body">
+            <h4>Rank #1 &amp; Stay There</h4>
+            <p>We don't just get you to the top of search engines — we keep you there with proven SEO expertise that drives ongoing organic visibility.</p>
+          </div>
+        </div>
+        <div class="wp">
+          <img class="wp-img" src="./Final HUB page_files/Transparent-Reporting.png" alt="Reporting">
+          <div class="wp-body">
+            <h4>Transparent Reporting &amp; Accountability</h4>
+            <p>No empty promises. You'll always know where your money is going and how it's performing with clear, actionable monthly insights.</p>
+          </div>
+        </div>
+        <div class="wp">
+          <img class="wp-img" src="./Final HUB page_files/Proven-Expertise.png" alt="Expertise">
+          <div class="wp-body">
+            <h4>Proven Expertise Across Industries</h4>
+            <p>With 12+ years and 25,000+ projects, our team knows what it takes to thrive in even the most competitive US industries.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rp">
+      <div class="rp-head">
+        <h3>Average Client Results — First 6 Months</h3>
+        <p>Based on 25,000+ projects delivered across the USA</p>
+      </div>
+      <div class="rr"><span class="rr-lbl">Organic Traffic Increase</span><div class="rr-right"><span class="rr-val">+187%</span><span class="rr-tag">SEO</span></div></div>
+      <div class="rr"><span class="rr-lbl">Paid Advertising ROAS</span><div class="rr-right"><span class="rr-val">4.8×</span><span class="rr-tag">PPC</span></div></div>
+      <div class="rr"><span class="rr-lbl">Lead Cost Reduction</span><div class="rr-right"><span class="rr-val">−42%</span><span class="rr-tag">Ads</span></div></div>
+      <div class="rr"><span class="rr-lbl">Social Engagement Lift</span><div class="rr-right"><span class="rr-val">+220%</span><span class="rr-tag">Social</span></div></div>
+      <div class="rr"><span class="rr-lbl">Page 1 Keywords (avg)</span><div class="rr-right"><span class="rr-val">12+</span><span class="rr-tag">SEO</span></div></div>
+      <div class="rr"><span class="rr-lbl">Client Retention Rate</span><div class="rr-right"><span class="rr-val">94%</span><span class="rr-tag">Overall</span></div></div>
+      <div class="rp-cta"><a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#lead-form" class="btn-p" style="font-size:13.5px;padding:.75rem 1.8rem">Get These Results →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="sec">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:.5rem;flex-wrap:wrap;gap:1rem">
+    <div>
+      <span class="sec-tag">Success Stories</span>
+      <h2 class="sec-title">Real Clients. <span class="tc">Real Results.</span></h2>
+    </div>
+    <a href="https://leadingedgeinfosolutions.com/portfolio/" class="btn-o" style="font-size:13.5px;padding:.65rem 1.6rem">View All Case Studies →</a>
+  </div>
+  <div class="cases-grid">
+    <div class="case-card">
+      <img class="case-img" src="./Final HUB page_files/wheelywheel.jpg" alt="WheelYWheels">
+      <div class="case-body">
+        <div class="case-ind">E-Commerce · Electric Vehicles</div>
+        <div class="case-result-big">+200%</div>
+        <div class="case-result-lbl">Boost in Sales</div>
+        <h4>WheelYWheels.com</h4>
+        <p>Ranked 12 high-intent keywords on Page 1 of Google, driving a massive increase in qualified traffic and direct revenue within 4 months.</p>
+        <div class="kpis"><span class="kpi">Sales +200%</span><span class="kpi">12 Keywords #1</span><span class="kpi">ewheels accessories</span></div>
+      </div>
+    </div>
+    <div class="case-card">
+      <img class="case-img" src="./Final HUB page_files/apex.jpg" alt="Apex Urgent Care">
+      <div class="case-body">
+        <div class="case-ind">Healthcare · Urgent Care · Texas</div>
+        <div class="case-result-big">+236%</div>
+        <div class="case-result-lbl">Increase in Clicks</div>
+        <h4>ApexUrgentClinic.com</h4>
+        <p>Dominated all local patient search queries in Cypress, TX — putting Apex on Page 1 for every high-value keyword in their market.</p>
+        <div class="kpis"><span class="kpi">Clicks +236%</span><span class="kpi">6 Keywords #1</span><span class="kpi">Local #1</span></div>
+      </div>
+    </div>
+    <div class="case-card">
+      <img class="case-img" src="./Final HUB page_files/Interloop.jpg" alt="Interloop">
+      <div class="case-body">
+        <div class="case-ind">B2B · Cross-Border Tax Advisory</div>
+        <div class="case-result-big">+82%</div>
+        <div class="case-result-lbl">Organic Click Growth</div>
+        <h4>INLPS.com</h4>
+        <p>Ranked 8 highly competitive B2B keywords including "cross border tax advisory" and "crypto advisory services" — all at position #1.</p>
+        <div class="kpis"><span class="kpi">Clicks +82%</span><span class="kpi">8 Keywords #1</span><span class="kpi">B2B Leader</span></div>
+      </div>
+    </div>
+    <div class="case-card">
+      <img class="case-img" src="./Final HUB page_files/bactria.jpg" alt="Bactria Australia">
+      <div class="case-body">
+        <div class="case-ind">Healthcare · Australia</div>
+        <div class="case-result-big">+200%</div>
+        <div class="case-result-lbl">Boost in Sales</div>
+        <h4>BacteriostaticWaterAustralia.com</h4>
+        <p>Ranked 8 medical niche keywords including "bacteriostatic water" and "sterile water for injection" to position #1, doubling revenue.</p>
+        <div class="kpis"><span class="kpi">Sales +200%</span><span class="kpi">8 Keywords #1</span><span class="kpi">Niche Domination</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec bg-off" id="process">
+  <div style="text-align:center">
+    <span class="sec-tag">How We Work</span>
+    <h2 class="sec-title" style="margin:0 auto .8rem">From Day 1 to <span class="tc">Digital Domination</span></h2>
+    <p class="sec-sub" style="margin:0 auto">Our proven 4-step framework turns your digital presence into a consistent revenue machine.</p>
+  </div>
+  <div class="proc-grid">
+    <div class="proc-card">
+      <img class="proc-img" src="./Final HUB page_files/kick-off-call-1.png" alt="Kick-off Call">
+      <div class="proc-body">
+        <div class="proc-num">Step 01</div>
+        <h4>Kick-Off Discovery Call</h4>
+        <p>We take a deep-dive into your brand, goals, audience, and competitive landscape. This becomes the foundation of your entire strategy.</p>
+      </div>
+    </div>
+    <div class="proc-card">
+      <img class="proc-img" src="./Final HUB page_files/Strategic-Planning-1.png" alt="Strategic Planning">
+      <div class="proc-body">
+        <div class="proc-num">Step 02</div>
+        <h4>Custom Strategy Blueprint</h4>
+        <p>A 90-day roadmap built for your specific goals — combining SEO, PPC, social, and content in one cohesive growth plan.</p>
+      </div>
+    </div>
+    <div class="proc-card">
+      <img class="proc-img" src="./Final HUB page_files/Clear-Communication-1.png" alt="Clear Communication">
+      <div class="proc-body">
+        <div class="proc-num">Step 03</div>
+        <h4>Execute with Clear Communication</h4>
+        <p>You're never left wondering. Our team executes across all channels while keeping you informed with regular updates and check-ins.</p>
+      </div>
+    </div>
+    <div class="proc-card">
+      <img class="proc-img" src="./Final HUB page_files/Result-Oriented-Approach.png" alt="Results">
+      <div class="proc-body">
+        <div class="proc-num">Step 04</div>
+        <h4>Results-Oriented Approach</h4>
+        <p>We continuously monitor KPIs, run A/B tests, and optimize campaigns to maximize ROI — scaling what works, cutting what doesn't.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec" id="reviews">
+  <div style="text-align:center">
+    <span class="sec-tag">Client Reviews</span>
+    <h2 class="sec-title">What Our Clients <span class="tc">Say</span></h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <img class="testi-stars" src="./Final HUB page_files/star-rating.png" alt="5 stars">
+      <p class="testi-text">"Very talented team of web and marketing experts. We used them to design our portal and then assigned them marketing — we are very happy with their work and effort. The results speak for themselves."</p>
+      <div class="testi-author">
+        <div class="t-avatar"><img src="./Final HUB page_files/jonath.png" alt="Jonathan Harrison"></div>
+        <div><div class="t-name">Jonathan Harrison</div><div class="t-role">Business Owner, USA</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <img class="testi-stars" src="./Final HUB page_files/star-rating.png" alt="5 stars">
+      <p class="testi-text">"A wonderful outfit of designers and programmers. They redesigned our 10-year-old website and did fantastic SEO work behind the scenes. We couldn't be more pleased with the results."</p>
+      <div class="testi-author">
+        <div class="t-avatar"><img src="./Final HUB page_files/steve.png" alt="Steve Gardner"></div>
+        <div><div class="t-name">Steve Gardner</div><div class="t-role">CEO, US-Based Company</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <img class="testi-stars" src="./Final HUB page_files/star-rating.png" alt="5 stars">
+      <p class="testi-text">"I have worked with Leading Edge for almost two years. I am impressed with their professionalism, communication, and crew. I recommend them to everyone for digital marketing and web design."</p>
+      <div class="testi-author">
+        <div class="t-avatar"><img src="./Final HUB page_files/hans-img.png" alt="Hans Boshard"></div>
+        <div><div class="t-name">Hans Boshard</div><div class="t-role">Entrepreneur, International Client</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT LOGOS -->
+<section class="sec bg-off">
+  <div style="text-align:center">
+    <span class="sec-tag">Trusted By</span>
+    <h2 class="sec-title">Brands That <span class="tc">Trust</span> LEIS</h2>
+  </div>
+  <div class="client-logos-grid">
+    <div class="cl-box"><img src="./Final HUB page_files/iskon.png" alt="ISKON"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/apexurgentclinic.png" alt="Apex Urgent Care"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/C-DAC.jpg" alt="C-DAC"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/goldenkeygroup.png" alt="Golden Key Group"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/NexGen-Agency.jpg" alt="NexGen Agency"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/office-on-deman.png" alt="Office On Demand"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/Hale-road-medical.jpg" alt="Hale Road Medical"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/ZAZA.png" alt="ZAZA Culture"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/renew.png" alt="Renew Lens"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/glam-and-glaze.jpg" alt="Glam &amp; Glaze"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/dr-geetika.png" alt="Dr. Geetika"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/AdventureExp.png" alt="AdventureExp"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/fs-insights.png" alt="FS Insights"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/Interloop.jpg" alt="Interloop"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/SOA.png" alt="SOA Spirit"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/thread-ink.png" alt="Thread Ink"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/wheelyweels.jpg" alt="WheelYWheels"></div>
+    <div class="cl-box"><img src="./Final HUB page_files/heera-collections.jpg" alt="Heera Collections"></div>
+  </div>
+</section>
+
+<!-- OFFICES -->
+<section class="offices">
+  <div style="text-align:center">
+    <span class="sec-tag">Our Offices</span>
+    <h2 class="sec-title" style="margin:0 auto .5rem">We're <span class="tc">Global</span>, Just Like Your Growth</h2>
+  </div>
+  <div class="offices-grid">
+    <div class="office-card">
+      <img src="./Final HUB page_files/usa-white.png" alt="USA" style="filter:invert(1) sepia(1) saturate(3) hue-rotate(175deg)">
+      <h4>USA</h4>
+      <p>412 N. Main Street, STE 100<br>Buffalo, Wyoming 82834</p>
+    </div>
+    <div class="office-card">
+      <img src="./Final HUB page_files/england-white.png" alt="UK" style="filter:invert(1) sepia(1) saturate(3) hue-rotate(175deg)">
+      <h4>UK</h4>
+      <p>Chynoweth House, Trevissome Park,<br>Truro TR4 8UN</p>
+    </div>
+    <div class="office-card">
+      <img src="./Final HUB page_files/canada-white.png" alt="Canada" style="filter:invert(1) sepia(1) saturate(3) hue-rotate(175deg)">
+      <h4>Canada</h4>
+      <p>Robson Street 1343,<br>Vancouver, BC V6G 1C9</p>
+    </div>
+    <div class="office-card">
+      <img src="./Final HUB page_files/india-white.png" alt="India" style="filter:invert(1) sepia(1) saturate(3) hue-rotate(175deg)">
+      <h4>India</h4>
+      <p>E-221 Phase 8B, Sector 74,<br>SAS Nagar, Punjab 140308</p>
+    </div>
+  </div>
+</section>
+
+<!-- GEO PAGES -->
+<section class="sec" id="geo-pages">
+  <div style="text-align:center;margin-bottom:3rem">
+    <span class="sec-tag">We Serve Across the USA</span>
+    <h2 class="sec-title">Find Our Services <span class="tc">In Your City</span></h2>
+    <p class="sec-sub" style="margin:0 auto">We deliver proven digital marketing results in every major US market. Select your city to explore location-specific SEO, PPC, and web strategies built for your local competition.</p>
+  </div>
+
+  <!-- SEO Services by City -->
+  <div class="geo-block">
+    <div class="geo-block-head">
+      <div class="geo-block-icon">🔍</div>
+      <div>
+        <div class="geo-block-label">SEO Services</div>
+        <h3 class="geo-block-title">Local SEO by City</h3>
+      </div>
+    </div>
+    <div class="geo-links-grid">
+      <a href="https://leadingedgeinfosolutions.com/seo-services-in-baltimore/" class="geo-link">Baltimore, MD</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">New York, NY</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Los Angeles, CA</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Houston, TX</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Chicago, IL</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Phoenix, AZ</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Philadelphia, PA</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">San Antonio, TX</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">San Diego, CA</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Dallas, TX</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Austin, TX</a>
+      <a href="https://leadingedgeinfosolutions.com/seo-agency/" class="geo-link">Jacksonville, FL</a>
+    </div>
+  </div>
+
+  <!-- PPC Services by City -->
+  <div class="geo-block">
+    <div class="geo-block-head">
+      <div class="geo-block-icon">📈</div>
+      <div>
+        <div class="geo-block-label">PPC &amp; Paid Ads</div>
+        <h3 class="geo-block-title">PPC Management by City</h3>
+      </div>
+    </div>
+    <div class="geo-links-grid">
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">New York, NY</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Miami, FL</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Atlanta, GA</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Seattle, WA</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Denver, CO</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Las Vegas, NV</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Portland, OR</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Nashville, TN</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Charlotte, NC</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Indianapolis, IN</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Columbus, OH</a>
+      <a href="https://leadingedgeinfosolutions.com/pay-per-click-marketing-services/" class="geo-link">Fort Worth, TX</a>
+    </div>
+  </div>
+
+  <!-- Web Design by City -->
+  <div class="geo-block">
+    <div class="geo-block-head">
+      <div class="geo-block-icon">💻</div>
+      <div>
+        <div class="geo-block-label">Web Design &amp; Development</div>
+        <h3 class="geo-block-title">Web Design by City</h3>
+      </div>
+    </div>
+    <div class="geo-links-grid">
+      <a href="https://leadingedgeinfosolutions.com/website-design-company-new-york/" class="geo-link">New York, NY</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Los Angeles, CA</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Chicago, IL</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Houston, TX</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">San Francisco, CA</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Boston, MA</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Washington, DC</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Detroit, MI</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Minneapolis, MN</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">San Jose, CA</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Tampa, FL</a>
+      <a href="https://leadingedgeinfosolutions.com/website-design-services/" class="geo-link">Memphis, TN</a>
+    </div>
+  </div>
+
+  <!-- Digital Marketing by Industry -->
+  <div class="geo-block">
+    <div class="geo-block-head">
+      <div class="geo-block-icon">🏭</div>
+      <div>
+        <div class="geo-block-label">Industry-Specific Marketing</div>
+        <h3 class="geo-block-title">Marketing by Industry</h3>
+      </div>
+    </div>
+    <div class="geo-links-grid">
+      <a href="https://leadingedgeinfosolutions.com/dental-digital-marketing-agency/" class="geo-link geo-link--industry">🦷 Dental Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/health-care-digital-marketing-agency/" class="geo-link geo-link--industry">🏥 Healthcare Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/real-estate-digital-marketing-agency/" class="geo-link geo-link--industry">🏠 Real Estate Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/law-firm-digital-marketing-agency/" class="geo-link geo-link--industry">⚖️ Law Firm Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/roofing-digital-marketing-agency/" class="geo-link geo-link--industry">🏗️ Roofing Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/hotel-digital-marketing-agency/" class="geo-link geo-link--industry">🏨 Hotel Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/restaurant-marketing-agency/" class="geo-link geo-link--industry">🍽️ Restaurant Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/pest-control-digital-marketing-agency/" class="geo-link geo-link--industry">🐛 Pest Control Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/locksmith-digital-marketing-agency/" class="geo-link geo-link--industry">🔑 Locksmith Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/skin-care-digital-marketing-agency/" class="geo-link geo-link--industry">✨ Skincare Marketing</a>
+      <a href="https://leadingedgeinfosolutions.com/ecommerce-seo-agency/" class="geo-link geo-link--industry">🛒 eCommerce SEO</a>
+      <a href="https://leadingedgeinfosolutions.com/industries/" class="geo-link geo-link--industry">📋 All Industries →</a>
+    </div>
+  </div>
+
+</section>
+
+<!-- GEO CSS -->
+<style>
+.geo-block{background:var(--white);border:1.5px solid var(--border);border-radius:16px;padding:2rem 2.2rem;margin-bottom:1.5rem;box-shadow:var(--sh-sm);transition:box-shadow .2s}
+.geo-block:hover{box-shadow:var(--sh-md)}
+.geo-block-head{display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border)}
+.geo-block-icon{width:48px;height:48px;background:var(--teal-bg);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.geo-block-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:3px}
+.geo-block-title{font-family:var(--fh);font-size:1.15rem;font-weight:800;color:var(--navy);margin:0}
+.geo-links-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:.65rem}
+.geo-link{display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--off);border:1.5px solid var(--border);border-radius:8px;padding:.6rem 1rem;font-size:13px;font-weight:600;color:var(--navy);transition:all .2s;text-decoration:none;line-height:1.3}
+.geo-link::after{content:'→';font-size:11px;color:var(--muted);flex-shrink:0;transition:all .2s}
+.geo-link:hover{background:var(--teal-bg);border-color:rgba(0,180,166,.4);color:var(--teal);transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,180,166,.12)}
+.geo-link:hover::after{color:var(--teal);transform:translateX(3px)}
+.geo-link--industry{justify-content:flex-start;gap:8px}
+.geo-link--industry::after{display:none}
+.geo-link--industry:last-child{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+.geo-link--industry:last-child:hover{background:var(--navy2);border-color:var(--navy2)}
+@media(max-width:1024px){.geo-links-grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:640px){.geo-links-grid{grid-template-columns:repeat(2,1fr)}.geo-block{padding:1.5rem}}
+</style>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <h2>Your Competitors Are<br><span>Ranking Above You</span> Right Now.</h2>
+  <p>Every day without a strong digital strategy is revenue left on the table. Claim your free, no-obligation audit and let's fix that — starting today.</p>
+  <div class="final-btns">
+    <a href="file:///C:/Users/Leadingedge1/Downloads/leis-landing-with-images_2.html#lead-form" class="btn-org">Claim My Free $500 Audit →</a>
+    <a href="https://calendly.com/leis1/30min" class="btn-w" target="_blank">Book a Strategy Call</a>
+  </div>
+  <p class="cta-sub">
+    No commitment. No credit card. No spam.&nbsp;&nbsp;
+    📞 <a href="tel:+18574918519">+1 857 491 8519</a>
+    &nbsp;|&nbsp; 🇺🇸 USA &nbsp;·&nbsp; 🇬🇧 UK &nbsp;·&nbsp; 🇨🇦 Canada &nbsp;·&nbsp; 🇮🇳 India
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <img src="./Final HUB page_files/leis-logo.webp" alt="LEIS" style="height:36px;width:auto;object-fit:contain;margin-bottom:.3rem">
+    <p>© 2026 Leading Edge Info Solutions (P) Ltd. All Rights Reserved.</p>
+  </div>
+  <div class="footer-links">
+    <a href="https://leadingedgeinfosolutions.com/privacy-policy/">Privacy Policy</a>
+    <a href="https://leadingedgeinfosolutions.com/contact-us/">Contact</a>
+    <a href="https://leadingedgeinfosolutions.com/get-a-quote/">Get a Quote</a>
+    <a href="https://leadingedgeinfosolutions.com/portfolio/">Portfolio</a>
+  </div>
+  <p>Google Partner · Meta Certified · Clutch Verified · 12+ Years</p>
+</footer>
+
+
+
+</body></html>
